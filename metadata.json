@@ -1,0 +1,6 @@
+{
+  "name": "NSE Stock Tracker & Crawler",
+  "description": "Real-time crawler and periodic tracker for major National Stock Exchange (NSE) stocks with technical logs, analytics chart and trending insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
